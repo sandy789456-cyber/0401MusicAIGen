@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Output files
+output/*.mid
+output/*.musicxml
+output/*.wav
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
