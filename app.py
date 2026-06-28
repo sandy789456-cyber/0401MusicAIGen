@@ -1,5 +1,7 @@
 # ============================================================
 # app.py
+# 
+# run:
 # python -m streamlit run app.py
 # 
 # Streamlit UI
